@@ -1,16 +1,22 @@
-## Hi there 👋
+# 👋 Hi there
 
-<!--
-**not-manmit/not-manmit** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+This is my **secondary GitHub account** created using my **student email** to access the **GitHub Student Developer Pack** 🧑‍🎓.
 
-Here are some ideas to get you started:
+💡 **Main Account:** [@manmit-s](https://github.com/manmit-s)  
+> For my main projects, contributions, and primary work, please visit my main profile.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+## 📌 About this Account
+
+- 🎓 Created for academic use and to benefit from student developer perks
+- 🧪 Used for test projects, prototypes, and experimental code
+- 🚀 Serious work and active contributions are on my main account
+
+---
+
+## 💬 Connect with Me
+
+If you’d like to collaborate or see more of my work, check out my main account above.
+
+Thanks for visiting! 🙌
